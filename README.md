@@ -165,7 +165,7 @@ Below are sample screenshots from the current project:
 - Improve AI accuracy with richer document indexing
 - Expand analytics with charts and trends
 
-## Additional Information for Judges
+## Additional Information
 This project demonstrates:
 - Full-stack development capability
 - AI integration in a practical use case
