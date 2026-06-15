@@ -57,6 +57,7 @@ Backend
 - Multer for file uploads
 - PDF parsing
 - Groq AI API for chat responses
+- MOSS for semantic document search and retrieval
 
 ## Project Structure
 - frontend/ - React application and user interface
@@ -152,6 +153,7 @@ Below are sample screenshots from the current project:
 - Gives users faster access to product-specific guidance
 - Helps companies organize product documents in one place
 - Uses AI to make troubleshooting more interactive and useful
+- Powered by MOSS for intelligent document retrieval from uploaded manuals
 
 ## Implemented Improvements
 - Added product ratings and reviews for customer feedback
